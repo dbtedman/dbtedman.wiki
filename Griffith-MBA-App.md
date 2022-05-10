@@ -4,8 +4,6 @@ Website to connect Griffith MBA to the wider community.
 
 **2012 - 2013**
 
-[example.com](https://example.com)
-
 ## Business Need
 
 Griffith MBA school had an initiative to expand their interconnection with the wider business community and for prospective MBA students.
