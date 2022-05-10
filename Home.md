@@ -1,1 +1,1 @@
-Welcome to the dbtedman wiki!
+See [github.com/dbtedman](https://github.com/dbtedman) instead.
