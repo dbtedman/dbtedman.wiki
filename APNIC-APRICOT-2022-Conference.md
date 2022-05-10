@@ -1,6 +1,6 @@
 ![Screenshot](https://example.com)
 
-Overview Placeholder
+Delivery of a conference platform and associated services to support the APRICOT 2022 Conference.
 
 **2021 to 2022**
 
